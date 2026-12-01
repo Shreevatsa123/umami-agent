@@ -1,0 +1,13 @@
+langchain[mcp]==1.5.0
+langgraph==1.2.20
+langchain-google-genai==4.5.0
+langchain-groq
+langsmith
+mcp==2.3.0
+ddgs==9.16.1
+requests==2.34.2
+langgraph-checkpoint-postgres
+psycopg[binary,pool]
+pillow
+uvicorn
+gradio
